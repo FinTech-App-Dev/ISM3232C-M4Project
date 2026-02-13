@@ -4,32 +4,25 @@
     <meta charset="UTF-8">
     <title>TodoIt</title>
 </head>
-
-<body id="todo-it" style="text-align:center">
-
+<body id="todo">
     <h1>TodoIt</h1>
 
-    <h3>Add new items</h3>
+    <h2>Add new items</h2>
     <p>
-        What needs to be done?
-        <input id="todo-input" />
-        <button id="add-todo">Add todo</button>
+        <input type="text" id="todoTask" placeholder="What needs to be done?" />
+        <input type="button" id="addButton" value="Add" />
     </p>
 
-    <h3>Current todo list</h3>
+    <h2>Current todo list</h2>
 
     <p>
-        Filter:
-        <input id="filter-todos" />
+        Filter: <input type="text" id="filterText" />
     </p>
 
-    <div id="todo-items">
-        <p>Nothing to do, hurray!</p>
-    </div>
+    <ul id="todoList"></ul>
 
-    <script src="dist/todo-it.js"></script>
+    <div id="message"></div>
+
+    <script src="todo-it.js"></script>
 </body>
 </html>
-
-
-
